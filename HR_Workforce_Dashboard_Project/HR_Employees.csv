@@ -1,0 +1,501 @@
+Employee_ID,Gender,Age,Department,Job_Level,Salary,Tenure (Years),Attrition,Exit_Reason,Hire_Date,Exit_Date,Exit_Type,Age Group,Tenure Group,Salary Band
+EMP0001,Female,28,Marketing,Mid-level,690000,0,No,,2025-08-27,,,25–34,0–2,6–10L
+EMP0002,Male,55,Marketing,Junior,370000,2,No,,2023-12-15,,,55+,0–2,<6L
+EMP0003,Male,59,HR,Manager,1320000,0,No,,2025-02-01,,,55+,0–2,10L+
+EMP0004,Male,21,Finance,Senior,990000,0,No,,2025-07-09,,,<25,0–2,6–10L
+EMP0005,Male,27,Finance,Senior,1140000,1,No,,2024-06-30,,,25–34,0–2,10L+
+EMP0006,Female,50,IT,Senior,1210000,17,Yes,Work-Life Balance,2008-05-15,2025-06-21,Voluntary,45–54,11+,10L+
+EMP0007,Male,25,Marketing,Junior,620000,0,No,,2025-08-04,,,25–34,0–2,6–10L
+EMP0008,Male,45,IT,Mid-level,760000,8,No,,2017-06-29,,,45–54,6–10,6–10L
+EMP0009,Male,38,Marketing,Mid-level,700000,2,No,,2023-10-05,,,35–44,0–2,6–10L
+EMP0010,Male,56,Finance,Mid-level,910000,7,No,,2018-12-04,,,55+,6–10,6–10L
+EMP0011,Male,46,Finance,Mid-level,850000,8,Yes,Management,2016-10-07,2025-03-16,Voluntary,45–54,6–10,6–10L
+EMP0012,Male,36,Sales,Manager,1360000,8,No,,2017-05-27,,,35–44,6–10,10L+
+EMP0013,Female,53,Sales,Mid-level,850000,15,Yes,Management,2010-10-15,2025-12-07,Voluntary,45–54,11+,6–10L
+EMP0014,Female,45,Operations,Senior,1120000,19,No,,2006-04-09,,,45–54,11+,10L+
+EMP0015,Male,28,IT,Senior,980000,8,No,,2017-02-07,,,25–34,6–10,6–10L
+EMP0016,Female,50,Sales,Mid-level,810000,0,No,,2025-08-18,,,45–54,0–2,6–10L
+EMP0017,Female,40,Marketing,Mid-level,760000,20,No,,2005-09-25,,,35–44,11+,6–10L
+EMP0018,Female,54,HR,Junior,380000,0,No,,2025-04-24,,,45–54,0–2,<6L
+EMP0019,Female,36,Finance,Junior,370000,1,No,,2024-03-15,,,35–44,0–2,<6L
+EMP0020,Male,55,IT,Mid-level,730000,4,Yes,Personal Reasons,2020-07-25,2025-05-02,Voluntary,55+,3–5,6–10L
+EMP0021,Female,55,Sales,Senior,1090000,6,No,,2019-06-11,,,55+,6–10,10L+
+EMP0022,Female,28,Operations,Mid-level,830000,3,Yes,Salary,2022-07-01,2025-07-11,Voluntary,25–34,3–5,6–10L
+EMP0023,Male,35,IT,Junior,510000,2,No,,2023-07-15,,,35–44,0–2,<6L
+EMP0024,Female,52,Marketing,Manager,1320000,6,No,,2019-03-15,,,45–54,6–10,10L+
+EMP0025,Female,33,Operations,Manager,1380000,1,Yes,Salary,2023-11-25,2025-05-25,Voluntary,25–34,0–2,10L+
+EMP0026,Male,27,Marketing,Junior,420000,0,No,,2025-07-10,,,25–34,0–2,<6L
+EMP0027,Female,49,HR,Manager,1320000,4,No,,2021-08-11,,,45–54,3–5,10L+
+EMP0028,Female,49,IT,Junior,370000,17,Yes,Organizational Decision,2007-05-05,2025-02-01,Involuntary,45–54,11+,<6L
+EMP0029,Male,47,Sales,Junior,400000,15,No,,2010-06-12,,,45–54,11+,<6L
+EMP0030,Male,37,Operations,Manager,1290000,14,No,,2011-01-12,,,35–44,11+,10L+
+EMP0031,Male,24,Sales,Senior,960000,4,No,,2021-11-30,,,<25,3–5,6–10L
+EMP0032,Male,53,Operations,Mid-level,670000,16,Yes,Career Growth,2009-03-08,2025-04-15,Voluntary,45–54,11+,6–10L
+EMP0033,Male,36,HR,Senior,1240000,1,No,,2024-05-30,,,35–44,0–2,10L+
+EMP0034,Male,41,Marketing,Senior,1090000,7,No,,2018-10-26,,,35–44,6–10,10L+
+EMP0035,Female,21,IT,Junior,370000,1,No,,2024-03-17,,,<25,0–2,<6L
+EMP0036,Male,37,HR,Mid-level,760000,4,No,,2021-11-26,,,35–44,3–5,6–10L
+EMP0037,Female,55,Operations,Junior,560000,9,No,,2016-02-02,,,55+,6–10,<6L
+EMP0038,Male,27,Finance,Mid-level,730000,2,No,,2023-11-07,,,25–34,0–2,6–10L
+EMP0039,Female,42,Sales,Manager,1330000,6,No,,2019-08-19,,,35–44,6–10,10L+
+EMP0040,Male,26,IT,Junior,350000,5,No,,2020-08-12,,,25–34,3–5,<6L
+EMP0041,Male,37,Sales,Manager,1420000,5,No,,2020-03-24,,,35–44,3–5,10L+
+EMP0042,Male,30,IT,Mid-level,780000,8,Yes,Work-Life Balance,2016-09-01,2025-06-25,Voluntary,25–34,6–10,6–10L
+EMP0043,Female,43,IT,Junior,460000,6,No,,2019-01-25,,,35–44,6–10,<6L
+EMP0044,Female,60,Operations,Mid-level,900000,4,No,,2021-09-01,,,55+,3–5,6–10L
+EMP0045,Female,22,Operations,Manager,1500000,0,No,,2025-07-13,,,<25,0–2,10L+
+EMP0046,Female,36,Marketing,Junior,470000,8,No,,2017-01-07,,,35–44,6–10,<6L
+EMP0047,Female,35,Operations,Senior,1040000,6,No,,2019-05-11,,,35–44,6–10,10L+
+EMP0048,Female,35,Sales,Senior,1030000,0,No,,2025-06-09,,,35–44,0–2,10L+
+EMP0049,Male,43,Finance,Senior,1250000,20,No,,2005-01-22,,,35–44,11+,10L+
+EMP0050,Female,32,Finance,Junior,380000,9,No,,2016-08-19,,,25–34,6–10,<6L
+EMP0051,Female,41,Finance,Junior,470000,13,No,,2012-04-16,,,35–44,11+,<6L
+EMP0052,Male,37,Sales,Mid-level,760000,1,No,,2024-12-30,,,35–44,0–2,6–10L
+EMP0053,Male,42,Marketing,Senior,1110000,19,No,,2006-11-02,,,35–44,11+,10L+
+EMP0054,Male,41,Operations,Mid-level,710000,12,No,,2013-03-25,,,35–44,11+,6–10L
+EMP0055,Male,32,Operations,Junior,440000,9,No,,2016-06-08,,,25–34,6–10,<6L
+EMP0056,Female,58,Operations,Manager,1390000,19,No,,2006-05-11,,,55+,11+,10L+
+EMP0057,Female,51,HR,Senior,970000,5,No,,2020-08-08,,,45–54,3–5,6–10L
+EMP0058,Male,40,Sales,Junior,360000,7,No,,2018-10-18,,,35–44,6–10,<6L
+EMP0059,Female,60,Operations,Mid-level,870000,2,No,,2023-02-12,,,55+,0–2,6–10L
+EMP0060,Female,46,Operations,Junior,590000,7,Yes,Career Growth,2018-01-12,2025-01-13,Voluntary,45–54,6–10,<6L
+EMP0061,Non-binary,54,Marketing,Manager,1290000,14,Yes,Personal Reasons,2011-06-28,2025-08-26,Voluntary,45–54,11+,10L+
+EMP0062,Female,41,HR,Manager,1510000,14,No,,2011-04-20,,,35–44,11+,10L+
+EMP0063,Male,31,Operations,Senior,1190000,11,No,,2014-05-17,,,25–34,11+,10L+
+EMP0064,Male,38,Marketing,Senior,1090000,16,No,,2009-09-03,,,35–44,11+,10L+
+EMP0065,Male,36,Finance,Junior,390000,8,No,,2017-03-31,,,35–44,6–10,<6L
+EMP0066,Male,30,Operations,Manager,1380000,3,Yes,Management,2021-12-19,2025-06-06,Voluntary,25–34,3–5,10L+
+EMP0067,Female,22,HR,Senior,1040000,2,No,,2023-12-28,,,<25,0–2,10L+
+EMP0068,Male,55,Operations,Manager,1320000,17,No,,2008-09-13,,,55+,11+,10L+
+EMP0069,Male,22,Operations,Manager,1480000,1,No,,2024-01-18,,,<25,0–2,10L+
+EMP0070,Female,29,Operations,Junior,370000,9,No,,2016-06-14,,,25–34,6–10,<6L
+EMP0071,Male,50,Sales,Mid-level,790000,5,Yes,Management,2020-01-05,2025-06-20,Voluntary,45–54,3–5,6–10L
+EMP0072,Male,37,Operations,Junior,650000,2,No,,2023-03-30,,,35–44,0–2,6–10L
+EMP0073,Male,25,Marketing,Mid-level,910000,5,Yes,Career Growth,2020-08-12,2025-12-16,Voluntary,25–34,3–5,6–10L
+EMP0074,Female,28,Operations,Senior,1000000,3,No,,2022-08-22,,,25–34,3–5,10L+
+EMP0075,Male,28,Marketing,Junior,640000,2,No,,2023-11-06,,,25–34,0–2,6–10L
+EMP0076,Female,45,Marketing,Junior,530000,12,No,,2013-09-23,,,45–54,11+,<6L
+EMP0077,Non-binary,36,Marketing,Junior,600000,3,No,,2022-07-30,,,35–44,3–5,6–10L
+EMP0078,Female,43,IT,Junior,510000,17,No,,2008-06-28,,,35–44,11+,<6L
+EMP0079,Female,47,IT,Manager,1470000,15,Yes,Career Growth,2009-08-11,2025-06-29,Voluntary,45–54,11+,10L+
+EMP0080,Female,38,Marketing,Manager,1510000,17,No,,2008-05-10,,,35–44,11+,10L+
+EMP0081,Male,41,Finance,Senior,1230000,7,No,,2018-11-18,,,35–44,6–10,10L+
+EMP0082,Female,57,Operations,Junior,500000,19,No,,2006-07-16,,,55+,11+,<6L
+EMP0083,Female,52,Sales,Senior,1030000,6,No,,2019-08-22,,,45–54,6–10,10L+
+EMP0084,Female,38,Marketing,Mid-level,880000,17,Yes,Personal Reasons,2008-08-16,2025-09-25,Voluntary,35–44,11+,6–10L
+EMP0085,Male,51,Marketing,Junior,370000,20,No,,2005-05-20,,,45–54,11+,<6L
+EMP0086,Female,36,Operations,Manager,1420000,9,No,,2016-06-27,,,35–44,6–10,10L+
+EMP0087,Male,56,Operations,Senior,1040000,10,No,,2015-05-15,,,55+,6–10,10L+
+EMP0088,Male,33,IT,Mid-level,710000,5,Yes,Management,2019-04-14,2025-04-01,Voluntary,25–34,3–5,6–10L
+EMP0089,Male,54,HR,Mid-level,740000,19,No,,2006-11-14,,,45–54,11+,6–10L
+EMP0090,Female,40,Sales,Senior,960000,0,No,,2025-10-27,,,35–44,0–2,6–10L
+EMP0091,Male,39,HR,Junior,620000,4,No,,2021-04-24,,,35–44,3–5,6–10L
+EMP0092,Female,51,Finance,Junior,430000,15,No,,2010-10-01,,,45–54,11+,<6L
+EMP0093,Male,28,Operations,Junior,390000,1,No,,2024-11-23,,,25–34,0–2,<6L
+EMP0094,Female,40,HR,Manager,1440000,2,No,,2023-11-01,,,35–44,0–2,10L+
+EMP0095,Female,35,HR,Senior,1220000,12,No,,2013-05-21,,,35–44,11+,10L+
+EMP0096,Female,40,Operations,Junior,650000,18,No,,2007-02-26,,,35–44,11+,6–10L
+EMP0097,Female,34,Marketing,Mid-level,700000,4,No,,2021-10-12,,,25–34,3–5,6–10L
+EMP0098,Male,21,Sales,Manager,1340000,1,No,,2024-03-01,,,<25,0–2,10L+
+EMP0099,Female,39,Finance,Mid-level,780000,14,Yes,Career Growth,2011-04-24,2025-09-03,Voluntary,35–44,11+,6–10L
+EMP0100,Female,30,Finance,Senior,1090000,1,Yes,Work-Life Balance,2023-09-26,2025-07-27,Voluntary,25–34,0–2,10L+
+EMP0101,Male,53,Finance,Junior,630000,17,No,,2008-11-23,,,45–54,11+,6–10L
+EMP0102,Female,59,Finance,Junior,590000,8,Yes,Work-Life Balance,2016-09-26,2025-09-05,Voluntary,55+,6–10,<6L
+EMP0103,Male,51,Sales,Mid-level,830000,16,No,,2009-08-14,,,45–54,11+,6–10L
+EMP0104,Male,26,Operations,Senior,1160000,3,No,,2022-07-14,,,25–34,3–5,10L+
+EMP0105,Female,42,Sales,Manager,1510000,13,No,,2012-08-08,,,35–44,11+,10L+
+EMP0106,Male,50,IT,Junior,590000,2,No,,2023-07-19,,,45–54,0–2,<6L
+EMP0107,Female,21,HR,Senior,1140000,1,No,,2024-09-25,,,<25,0–2,10L+
+EMP0108,Male,49,Marketing,Senior,1090000,1,Yes,Organizational Decision,2024-01-17,2025-03-25,Involuntary,45–54,0–2,10L+
+EMP0109,Male,59,IT,Junior,520000,7,No,,2018-07-26,,,55+,6–10,<6L
+EMP0110,Female,28,Sales,Mid-level,800000,7,No,,2018-02-04,,,25–34,6–10,6–10L
+EMP0111,Male,53,Finance,Manager,1320000,8,No,,2017-04-29,,,45–54,6–10,10L+
+EMP0112,Male,45,Sales,Mid-level,920000,6,No,,2019-04-16,,,45–54,6–10,6–10L
+EMP0113,Male,42,Operations,Senior,1180000,16,No,,2010-01-02,,,35–44,11+,10L+
+EMP0114,Male,58,HR,Manager,1360000,15,No,,2010-05-20,,,55+,11+,10L+
+EMP0115,Male,45,HR,Mid-level,830000,14,No,,2011-09-29,,,45–54,11+,6–10L
+EMP0116,Non-binary,23,Operations,Manager,1370000,2,No,,2023-01-04,,,<25,0–2,10L+
+EMP0117,Male,30,Marketing,Senior,1220000,7,No,,2018-10-29,,,25–34,6–10,10L+
+EMP0118,Male,27,Operations,Mid-level,670000,7,Yes,Work-Life Balance,2018-03-25,2025-10-19,Voluntary,25–34,6–10,6–10L
+EMP0119,Female,46,Marketing,Manager,1550000,20,Yes,Management,2004-08-09,2025-07-16,Voluntary,45–54,11+,10L+
+EMP0120,Female,60,IT,Senior,1020000,2,No,,2023-01-15,,,55+,0–2,10L+
+EMP0121,Male,27,Operations,Senior,1230000,1,No,,2024-01-10,,,25–34,0–2,10L+
+EMP0122,Female,24,Finance,Mid-level,720000,2,No,,2023-05-25,,,<25,0–2,6–10L
+EMP0123,Male,32,HR,Mid-level,800000,2,Yes,Organizational Decision,2022-08-11,2025-02-22,Involuntary,25–34,0–2,6–10L
+EMP0124,Male,37,Operations,Manager,1530000,14,No,,2011-12-30,,,35–44,11+,10L+
+EMP0125,Female,31,HR,Senior,1150000,1,No,,2024-07-07,,,25–34,0–2,10L+
+EMP0126,Male,37,Marketing,Manager,1520000,14,No,,2011-09-24,,,35–44,11+,10L+
+EMP0127,Female,45,Sales,Senior,950000,18,No,,2007-08-06,,,45–54,11+,6–10L
+EMP0128,Male,46,Marketing,Manager,1510000,8,Yes,Organizational Decision,2016-12-21,2025-01-14,Involuntary,45–54,6–10,10L+
+EMP0129,Female,59,Sales,Senior,1160000,11,Yes,Career Growth,2013-11-14,2025-09-25,Voluntary,55+,11+,10L+
+EMP0130,Male,23,Marketing,Senior,1180000,2,No,,2023-12-14,,,<25,0–2,10L+
+EMP0131,Male,41,Finance,Senior,1110000,13,No,,2012-10-27,,,35–44,11+,10L+
+EMP0132,Female,31,Finance,Senior,1180000,4,No,,2021-04-29,,,25–34,3–5,10L+
+EMP0133,Male,50,IT,Manager,1550000,2,Yes,Personal Reasons,2022-09-26,2025-09-07,Voluntary,45–54,0–2,10L+
+EMP0134,Female,21,Operations,Senior,1160000,1,No,,2024-05-12,,,<25,0–2,10L+
+EMP0135,Male,58,Finance,Junior,560000,12,No,,2013-06-26,,,55+,11+,<6L
+EMP0136,Male,60,IT,Mid-level,850000,17,No,,2008-02-26,,,55+,11+,6–10L
+EMP0137,Male,40,Operations,Junior,650000,20,No,,2005-10-25,,,35–44,11+,6–10L
+EMP0138,Male,28,Operations,Manager,1390000,1,Yes,Personal Reasons,2024-01-21,2025-03-31,Voluntary,25–34,0–2,10L+
+EMP0139,Female,30,Marketing,Manager,1550000,6,No,,2019-04-26,,,25–34,6–10,10L+
+EMP0140,Non-binary,44,IT,Senior,980000,6,No,,2019-09-03,,,35–44,6–10,6–10L
+EMP0141,Female,55,Finance,Senior,1010000,20,No,,2005-06-15,,,55+,11+,10L+
+EMP0142,Non-binary,26,Operations,Junior,360000,5,Yes,Career Growth,2019-04-09,2025-02-07,Voluntary,25–34,3–5,<6L
+EMP0143,Male,34,HR,Mid-level,830000,1,No,,2024-03-22,,,25–34,0–2,6–10L
+EMP0144,Female,42,Sales,Junior,430000,4,No,,2021-03-01,,,35–44,3–5,<6L
+EMP0145,Female,29,Sales,Junior,560000,8,No,,2017-10-04,,,25–34,6–10,<6L
+EMP0146,Male,21,Sales,Senior,950000,1,No,,2024-08-31,,,<25,0–2,6–10L
+EMP0147,Female,29,IT,Manager,1390000,6,No,,2019-11-30,,,25–34,6–10,10L+
+EMP0148,Female,58,HR,Junior,580000,3,No,,2022-09-09,,,55+,3–5,<6L
+EMP0149,Female,54,Marketing,Junior,500000,9,No,,2016-12-17,,,45–54,6–10,<6L
+EMP0150,Male,27,Operations,Junior,630000,7,No,,2018-05-19,,,25–34,6–10,6–10L
+EMP0151,Female,30,HR,Senior,1070000,1,Yes,Organizational Decision,2023-03-28,2025-02-15,Involuntary,25–34,0–2,10L+
+EMP0152,Female,53,Operations,Junior,620000,19,No,,2006-01-10,,,45–54,11+,6–10L
+EMP0153,Female,34,HR,Manager,1350000,6,No,,2019-09-07,,,25–34,6–10,10L+
+EMP0154,Female,47,Operations,Senior,1060000,3,No,,2022-07-24,,,45–54,3–5,10L+
+EMP0155,Female,51,Marketing,Manager,1280000,2,Yes,Work-Life Balance,2023-10-02,2025-11-18,Voluntary,45–54,0–2,10L+
+EMP0156,Male,24,HR,Senior,1160000,4,No,,2021-03-19,,,<25,3–5,10L+
+EMP0157,Male,48,Finance,Senior,1060000,1,No,,2024-02-27,,,45–54,0–2,10L+
+EMP0158,Female,34,HR,Junior,460000,2,No,,2023-09-08,,,25–34,0–2,<6L
+EMP0159,Female,28,Finance,Junior,540000,4,No,,2021-05-26,,,25–34,3–5,<6L
+EMP0160,Female,38,Marketing,Senior,1060000,0,Yes,Career Growth,2024-07-31,2025-01-06,Voluntary,35–44,0–2,10L+
+EMP0161,Female,25,Operations,Junior,580000,1,No,,2024-12-15,,,25–34,0–2,<6L
+EMP0162,Male,47,Operations,Senior,1180000,14,No,,2011-06-28,,,45–54,11+,10L+
+EMP0163,Female,59,HR,Mid-level,890000,2,No,,2023-10-13,,,55+,0–2,6–10L
+EMP0164,Male,26,Marketing,Manager,1440000,2,No,,2023-05-28,,,25–34,0–2,10L+
+EMP0165,Male,34,Finance,Manager,1280000,12,No,,2013-07-10,,,25–34,11+,10L+
+EMP0166,Male,58,Marketing,Junior,420000,15,No,,2010-07-30,,,55+,11+,<6L
+EMP0167,Male,24,HR,Senior,1040000,0,Yes,Salary,2025-07-05,2025-09-14,Voluntary,<25,0–2,10L+
+EMP0168,Female,32,Operations,Mid-level,810000,2,No,,2023-01-05,,,25–34,0–2,6–10L
+EMP0169,Male,43,Marketing,Manager,1250000,2,No,,2023-12-10,,,35–44,0–2,10L+
+EMP0170,Male,41,IT,Manager,1340000,18,No,,2007-06-11,,,35–44,11+,10L+
+EMP0171,Female,41,IT,Manager,1510000,5,No,,2020-02-19,,,35–44,3–5,10L+
+EMP0172,Male,26,Finance,Manager,1430000,3,No,,2022-08-29,,,25–34,3–5,10L+
+EMP0173,Male,46,IT,Senior,1190000,9,No,,2016-09-10,,,45–54,6–10,10L+
+EMP0174,Female,28,HR,Senior,1180000,8,No,,2017-07-07,,,25–34,6–10,10L+
+EMP0175,Male,30,Marketing,Mid-level,840000,3,Yes,Salary,2022-05-13,2025-08-22,Voluntary,25–34,3–5,6–10L
+EMP0176,Female,52,Marketing,Manager,1460000,14,No,,2011-03-13,,,45–54,11+,10L+
+EMP0177,Male,60,HR,Senior,990000,10,No,,2015-02-15,,,55+,6–10,6–10L
+EMP0178,Male,49,Operations,Junior,460000,20,No,,2005-08-17,,,45–54,11+,<6L
+EMP0179,Female,50,Finance,Junior,550000,14,Yes,Organizational Decision,2011-02-03,2025-06-26,Involuntary,45–54,11+,<6L
+EMP0180,Female,59,HR,Junior,490000,16,No,,2009-03-12,,,55+,11+,<6L
+EMP0181,Male,33,HR,Mid-level,950000,5,No,,2020-04-19,,,25–34,3–5,6–10L
+EMP0182,Female,42,IT,Junior,420000,2,No,,2023-10-04,,,35–44,0–2,<6L
+EMP0183,Male,54,Operations,Senior,1240000,16,No,,2009-07-01,,,45–54,11+,10L+
+EMP0184,Female,42,Operations,Senior,970000,19,Yes,Personal Reasons,2005-03-21,2025-02-11,Voluntary,35–44,11+,6–10L
+EMP0185,Male,37,Finance,Mid-level,940000,4,No,,2021-03-08,,,35–44,3–5,6–10L
+EMP0186,Male,46,Marketing,Senior,1120000,4,No,,2021-11-18,,,45–54,3–5,10L+
+EMP0187,Female,29,Finance,Senior,950000,8,Yes,Career Growth,2016-06-21,2025-01-22,Voluntary,25–34,6–10,6–10L
+EMP0188,Male,52,Finance,Mid-level,670000,6,No,,2019-10-23,,,45–54,6–10,6–10L
+EMP0189,Male,53,IT,Junior,560000,17,No,,2008-04-09,,,45–54,11+,<6L
+EMP0190,Female,29,HR,Mid-level,910000,9,No,,2016-10-10,,,25–34,6–10,6–10L
+EMP0191,Female,31,HR,Senior,1160000,11,No,,2014-06-06,,,25–34,11+,10L+
+EMP0192,Male,60,Operations,Mid-level,820000,9,No,,2016-05-17,,,55+,6–10,6–10L
+EMP0193,Female,33,Operations,Manager,1390000,5,No,,2020-03-14,,,25–34,3–5,10L+
+EMP0194,Female,53,Operations,Mid-level,900000,16,No,,2009-10-13,,,45–54,11+,6–10L
+EMP0195,Female,24,Finance,Junior,570000,3,No,,2022-03-23,,,<25,3–5,<6L
+EMP0196,Female,39,IT,Manager,1530000,2,No,,2023-08-14,,,35–44,0–2,10L+
+EMP0197,Male,26,Operations,Junior,480000,1,No,,2024-07-05,,,25–34,0–2,<6L
+EMP0198,Male,44,HR,Senior,1020000,7,No,,2018-11-21,,,35–44,6–10,10L+
+EMP0199,Female,42,IT,Manager,1470000,4,No,,2021-08-07,,,35–44,3–5,10L+
+EMP0200,Male,51,Marketing,Junior,430000,14,No,,2011-11-24,,,45–54,11+,<6L
+EMP0201,Male,56,Sales,Senior,1020000,19,No,,2006-11-09,,,55+,11+,10L+
+EMP0202,Male,36,IT,Manager,1270000,13,No,,2012-02-19,,,35–44,11+,10L+
+EMP0203,Male,59,Operations,Mid-level,870000,17,Yes,Management,2007-06-26,2025-04-12,Voluntary,55+,11+,6–10L
+EMP0204,Female,36,Finance,Junior,510000,13,No,,2012-01-26,,,35–44,11+,<6L
+EMP0205,Female,54,IT,Junior,470000,17,No,,2008-04-19,,,45–54,11+,<6L
+EMP0206,Male,45,IT,Senior,1200000,11,No,,2014-12-25,,,45–54,11+,10L+
+EMP0207,Non-binary,27,Sales,Senior,1210000,5,Yes,Management,2019-09-29,2025-07-04,Voluntary,25–34,3–5,10L+
+EMP0208,Female,32,Operations,Senior,1010000,12,Yes,Career Growth,2013-04-25,2025-05-11,Voluntary,25–34,11+,10L+
+EMP0209,Male,40,Finance,Manager,1330000,16,No,,2009-03-31,,,35–44,11+,10L+
+EMP0210,Male,33,Marketing,Senior,1030000,4,No,,2021-12-07,,,25–34,3–5,10L+
+EMP0211,Male,48,Finance,Senior,1000000,12,No,,2013-06-19,,,45–54,11+,10L+
+EMP0212,Male,44,Operations,Manager,1270000,16,No,,2009-11-22,,,35–44,11+,10L+
+EMP0213,Male,55,Sales,Senior,1160000,9,No,,2016-11-22,,,55+,6–10,10L+
+EMP0214,Female,59,Operations,Manager,1260000,13,Yes,Work-Life Balance,2011-11-23,2025-05-18,Voluntary,55+,11+,10L+
+EMP0215,Female,38,Operations,Senior,1110000,1,Yes,Career Growth,2023-07-16,2025-02-08,Voluntary,35–44,0–2,10L+
+EMP0216,Male,59,Sales,Senior,1060000,14,Yes,Personal Reasons,2011-08-02,2025-11-27,Voluntary,55+,11+,10L+
+EMP0217,Male,49,Sales,Mid-level,810000,11,No,,2014-11-24,,,45–54,11+,6–10L
+EMP0218,Female,38,Finance,Mid-level,800000,7,No,,2018-12-19,,,35–44,6–10,6–10L
+EMP0219,Non-binary,28,HR,Manager,1310000,4,No,,2021-01-05,,,25–34,3–5,10L+
+EMP0220,Female,52,Finance,Mid-level,930000,6,Yes,Salary,2019-04-08,2025-11-24,Voluntary,45–54,6–10,6–10L
+EMP0221,Male,43,Finance,Senior,1220000,2,No,,2023-08-05,,,35–44,0–2,10L+
+EMP0222,Female,32,Marketing,Junior,410000,12,No,,2013-09-10,,,25–34,11+,<6L
+EMP0223,Female,52,Sales,Senior,1090000,0,No,,2025-03-12,,,45–54,0–2,10L+
+EMP0224,Non-binary,29,HR,Senior,1070000,9,No,,2016-11-29,,,25–34,6–10,10L+
+EMP0225,Female,51,Marketing,Junior,390000,16,No,,2009-06-08,,,45–54,11+,<6L
+EMP0226,Female,25,Marketing,Senior,990000,3,No,,2022-04-11,,,25–34,3–5,6–10L
+EMP0227,Female,58,HR,Manager,1410000,5,No,,2020-10-26,,,55+,3–5,10L+
+EMP0228,Female,28,IT,Mid-level,750000,8,No,,2017-10-09,,,25–34,6–10,6–10L
+EMP0229,Female,43,Sales,Senior,1010000,16,No,,2009-11-24,,,35–44,11+,10L+
+EMP0230,Female,38,HR,Junior,510000,4,No,,2021-02-20,,,35–44,3–5,<6L
+EMP0231,Female,58,HR,Senior,1210000,4,No,,2021-02-15,,,55+,3–5,10L+
+EMP0232,Male,22,IT,Senior,1150000,0,Yes,Personal Reasons,2024-04-16,2025-02-06,Voluntary,<25,0–2,10L+
+EMP0233,Female,22,Marketing,Senior,1150000,1,No,,2024-03-26,,,<25,0–2,10L+
+EMP0234,Male,36,Operations,Junior,400000,12,No,,2013-11-26,,,35–44,11+,<6L
+EMP0235,Female,50,Operations,Senior,1220000,6,No,,2019-10-20,,,45–54,6–10,10L+
+EMP0236,Male,43,Marketing,Junior,450000,12,No,,2013-06-27,,,35–44,11+,<6L
+EMP0237,Female,38,IT,Junior,440000,14,No,,2011-11-15,,,35–44,11+,<6L
+EMP0238,Female,47,HR,Senior,1240000,7,No,,2018-10-12,,,45–54,6–10,10L+
+EMP0239,Female,33,Finance,Manager,1400000,12,No,,2013-04-14,,,25–34,11+,10L+
+EMP0240,Male,22,Operations,Manager,1550000,0,No,,2025-04-16,,,<25,0–2,10L+
+EMP0241,Male,43,HR,Manager,1340000,1,Yes,Salary,2023-06-21,2025-04-22,Voluntary,35–44,0–2,10L+
+EMP0242,Female,44,Finance,Junior,530000,12,No,,2013-06-11,,,35–44,11+,<6L
+EMP0243,Female,56,Finance,Senior,1210000,9,Yes,Organizational Decision,2015-09-01,2025-04-17,Involuntary,55+,6–10,10L+
+EMP0244,Male,29,IT,Senior,1190000,1,No,,2024-07-10,,,25–34,0–2,10L+
+EMP0245,Female,53,HR,Junior,390000,12,No,,2013-12-10,,,45–54,11+,<6L
+EMP0246,Male,54,Operations,Senior,1240000,14,Yes,Career Growth,2011-02-03,2025-04-12,Voluntary,45–54,11+,10L+
+EMP0247,Female,40,HR,Manager,1470000,18,No,,2007-04-19,,,35–44,11+,10L+
+EMP0248,Male,22,Operations,Manager,1430000,1,No,,2024-11-04,,,<25,0–2,10L+
+EMP0249,Male,22,Marketing,Mid-level,880000,2,No,,2023-01-30,,,<25,0–2,6–10L
+EMP0250,Female,31,Operations,Manager,1290000,8,No,,2017-02-18,,,25–34,6–10,10L+
+EMP0251,Male,23,Sales,Manager,1290000,0,Yes,Career Growth,2024-12-10,2025-05-20,Voluntary,<25,0–2,10L+
+EMP0252,Male,51,HR,Mid-level,820000,1,No,,2024-04-09,,,45–54,0–2,6–10L
+EMP0253,Female,51,Marketing,Manager,1540000,16,No,,2009-10-07,,,45–54,11+,10L+
+EMP0254,Female,43,HR,Manager,1310000,20,No,,2005-08-22,,,35–44,11+,10L+
+EMP0255,Male,56,Finance,Senior,1170000,9,No,,2016-08-02,,,55+,6–10,10L+
+EMP0256,Male,52,Marketing,Senior,1040000,10,No,,2015-03-22,,,45–54,6–10,10L+
+EMP0257,Female,55,Marketing,Senior,1250000,12,No,,2013-06-14,,,55+,11+,10L+
+EMP0258,Male,39,Sales,Manager,1450000,1,Yes,Management,2024-05-27,2025-11-21,Voluntary,35–44,0–2,10L+
+EMP0259,Female,38,HR,Junior,540000,17,No,,2008-10-25,,,35–44,11+,<6L
+EMP0260,Male,36,Sales,Mid-level,850000,1,No,,2024-04-03,,,35–44,0–2,6–10L
+EMP0261,Female,47,IT,Mid-level,650000,10,No,,2015-11-12,,,45–54,6–10,6–10L
+EMP0262,Male,47,Sales,Manager,1450000,20,No,,2005-05-06,,,45–54,11+,10L+
+EMP0263,Female,41,Finance,Mid-level,820000,9,No,,2016-11-17,,,35–44,6–10,6–10L
+EMP0264,Male,32,IT,Junior,610000,6,No,,2019-10-03,,,25–34,6–10,6–10L
+EMP0265,Male,32,Operations,Junior,350000,11,No,,2014-08-07,,,25–34,11+,<6L
+EMP0266,Female,27,HR,Manager,1530000,5,No,,2020-02-07,,,25–34,3–5,10L+
+EMP0267,Female,50,HR,Senior,1000000,8,No,,2017-11-05,,,45–54,6–10,10L+
+EMP0268,Female,37,Marketing,Mid-level,700000,5,Yes,Management,2020-02-12,2025-07-12,Voluntary,35–44,3–5,6–10L
+EMP0269,Male,41,HR,Mid-level,690000,2,No,,2023-11-13,,,35–44,0–2,6–10L
+EMP0270,Male,21,Sales,Senior,1250000,1,No,,2024-05-16,,,<25,0–2,10L+
+EMP0271,Female,57,HR,Mid-level,660000,0,No,,2025-06-29,,,55+,0–2,6–10L
+EMP0272,Male,40,Operations,Senior,1170000,5,No,,2020-04-18,,,35–44,3–5,10L+
+EMP0273,Male,44,Finance,Manager,1290000,19,No,,2006-10-28,,,35–44,11+,10L+
+EMP0274,Male,44,HR,Mid-level,890000,13,No,,2012-05-06,,,35–44,11+,6–10L
+EMP0275,Female,26,HR,Senior,970000,4,No,,2021-01-05,,,25–34,3–5,6–10L
+EMP0276,Male,24,IT,Mid-level,700000,4,No,,2021-09-19,,,<25,3–5,6–10L
+EMP0277,Female,49,HR,Manager,1270000,3,No,,2022-03-08,,,45–54,3–5,10L+
+EMP0278,Female,24,Operations,Junior,520000,3,Yes,Work-Life Balance,2021-10-12,2025-06-02,Voluntary,<25,3–5,<6L
+EMP0279,Male,37,Operations,Junior,360000,0,No,,2025-03-09,,,35–44,0–2,<6L
+EMP0280,Male,25,Marketing,Manager,1260000,4,No,,2021-11-26,,,25–34,3–5,10L+
+EMP0281,Female,29,Sales,Manager,1520000,6,No,,2019-06-20,,,25–34,6–10,10L+
+EMP0282,Female,45,Operations,Mid-level,850000,2,No,,2023-01-27,,,45–54,0–2,6–10L
+EMP0283,Male,32,IT,Mid-level,910000,8,No,,2017-10-28,,,25–34,6–10,6–10L
+EMP0284,Male,40,IT,Manager,1420000,14,No,,2011-03-31,,,35–44,11+,10L+
+EMP0285,Female,36,Sales,Mid-level,940000,14,No,,2011-08-15,,,35–44,11+,6–10L
+EMP0286,Male,23,IT,Mid-level,710000,3,No,,2022-12-23,,,<25,3–5,6–10L
+EMP0287,Female,23,HR,Junior,420000,3,No,,2022-01-05,,,<25,3–5,<6L
+EMP0288,Non-binary,49,Operations,Mid-level,810000,7,No,,2018-12-04,,,45–54,6–10,6–10L
+EMP0289,Male,57,Sales,Senior,1020000,10,No,,2015-01-23,,,55+,6–10,10L+
+EMP0290,Female,54,Sales,Junior,520000,7,No,,2018-08-14,,,45–54,6–10,<6L
+EMP0291,Female,32,Marketing,Manager,1260000,10,No,,2015-03-24,,,25–34,6–10,10L+
+EMP0292,Male,45,Marketing,Manager,1290000,16,No,,2009-06-04,,,45–54,11+,10L+
+EMP0293,Female,55,Sales,Senior,1220000,15,No,,2010-09-10,,,55+,11+,10L+
+EMP0294,Male,24,Operations,Mid-level,770000,4,No,,2021-06-01,,,<25,3–5,6–10L
+EMP0295,Male,42,Sales,Junior,520000,20,Yes,Career Growth,2004-11-11,2025-05-15,Voluntary,35–44,11+,<6L
+EMP0296,Male,59,Operations,Mid-level,800000,19,Yes,Work-Life Balance,2006-08-24,2025-11-24,Voluntary,55+,11+,6–10L
+EMP0297,Male,34,IT,Manager,1540000,14,No,,2011-11-04,,,25–34,11+,10L+
+EMP0298,Male,34,HR,Senior,1190000,6,No,,2019-03-25,,,25–34,6–10,10L+
+EMP0299,Female,55,Operations,Senior,1110000,20,No,,2005-08-24,,,55+,11+,10L+
+EMP0300,Male,27,Operations,Mid-level,760000,7,No,,2018-07-22,,,25–34,6–10,6–10L
+EMP0301,Female,57,IT,Senior,1120000,7,No,,2018-12-24,,,55+,6–10,10L+
+EMP0302,Female,47,HR,Mid-level,770000,9,No,,2016-07-17,,,45–54,6–10,6–10L
+EMP0303,Female,52,Sales,Senior,1030000,17,No,,2008-01-19,,,45–54,11+,10L+
+EMP0304,Female,52,Operations,Mid-level,880000,14,Yes,Career Growth,2011-04-12,2025-07-04,Voluntary,45–54,11+,6–10L
+EMP0305,Female,24,HR,Junior,590000,4,Yes,Career Growth,2020-12-16,2025-11-23,Voluntary,<25,3–5,<6L
+EMP0306,Female,25,Sales,Manager,1360000,5,Yes,Personal Reasons,2019-12-28,2025-09-11,Voluntary,25–34,3–5,10L+
+EMP0307,Female,52,Marketing,Junior,350000,0,Yes,Work-Life Balance,2024-08-25,2025-03-24,Voluntary,45–54,0–2,<6L
+EMP0308,Female,22,Finance,Manager,1500000,2,No,,2023-01-20,,,<25,0–2,10L+
+EMP0309,Female,27,Sales,Mid-level,840000,1,No,,2024-08-29,,,25–34,0–2,6–10L
+EMP0310,Female,38,Finance,Mid-level,870000,12,Yes,Salary,2012-10-17,2025-06-07,Voluntary,35–44,11+,6–10L
+EMP0311,Female,23,Marketing,Manager,1260000,0,No,,2025-06-20,,,<25,0–2,10L+
+EMP0312,Female,31,Marketing,Senior,1130000,1,No,,2024-05-22,,,25–34,0–2,10L+
+EMP0313,Male,54,IT,Manager,1330000,1,No,,2024-01-11,,,45–54,0–2,10L+
+EMP0314,Female,38,IT,Mid-level,940000,17,No,,2008-12-18,,,35–44,11+,6–10L
+EMP0315,Male,34,IT,Junior,440000,9,No,,2016-06-12,,,25–34,6–10,<6L
+EMP0316,Female,57,Sales,Senior,1070000,12,No,,2013-04-01,,,55+,11+,10L+
+EMP0317,Male,26,Sales,Junior,380000,4,No,,2021-07-07,,,25–34,3–5,<6L
+EMP0318,Male,42,IT,Manager,1490000,19,No,,2006-03-06,,,35–44,11+,10L+
+EMP0319,Male,38,Marketing,Manager,1380000,14,No,,2011-07-05,,,35–44,11+,10L+
+EMP0320,Male,45,HR,Mid-level,870000,2,No,,2023-08-02,,,45–54,0–2,6–10L
+EMP0321,Male,30,Finance,Mid-level,880000,6,No,,2019-02-11,,,25–34,6–10,6–10L
+EMP0322,Male,27,Finance,Senior,1190000,1,Yes,Career Growth,2023-12-12,2025-07-27,Voluntary,25–34,0–2,10L+
+EMP0323,Male,49,Operations,Junior,350000,17,No,,2008-06-09,,,45–54,11+,<6L
+EMP0324,Male,26,HR,Manager,1250000,4,No,,2021-07-18,,,25–34,3–5,10L+
+EMP0325,Male,26,Operations,Mid-level,860000,5,No,,2020-08-29,,,25–34,3–5,6–10L
+EMP0326,Male,38,Sales,Junior,400000,9,No,,2016-10-19,,,35–44,6–10,<6L
+EMP0327,Male,40,Operations,Senior,1250000,15,No,,2010-07-03,,,35–44,11+,10L+
+EMP0328,Male,52,Marketing,Junior,390000,19,No,,2006-05-15,,,45–54,11+,<6L
+EMP0329,Male,42,Operations,Manager,1350000,19,No,,2006-07-20,,,35–44,11+,10L+
+EMP0330,Male,59,Marketing,Mid-level,800000,4,No,,2021-02-26,,,55+,3–5,6–10L
+EMP0331,Female,41,Operations,Manager,1550000,9,No,,2016-02-12,,,35–44,6–10,10L+
+EMP0332,Female,41,Sales,Senior,980000,12,No,,2013-06-15,,,35–44,11+,6–10L
+EMP0333,Female,58,Sales,Manager,1550000,17,Yes,Management,2008-03-15,2025-03-25,Voluntary,55+,11+,10L+
+EMP0334,Male,25,Marketing,Senior,1020000,3,No,,2022-10-21,,,25–34,3–5,10L+
+EMP0335,Female,48,Sales,Manager,1420000,12,Yes,Management,2012-06-30,2025-02-28,Voluntary,45–54,11+,10L+
+EMP0336,Male,55,Finance,Junior,590000,19,No,,2006-11-22,,,55+,11+,<6L
+EMP0337,Female,43,Marketing,Manager,1550000,5,No,,2020-12-09,,,35–44,3–5,10L+
+EMP0338,Female,27,Operations,Mid-level,790000,0,Yes,Management,2024-12-21,2025-09-09,Voluntary,25–34,0–2,6–10L
+EMP0339,Male,53,HR,Manager,1280000,4,No,,2021-12-19,,,45–54,3–5,10L+
+EMP0340,Male,28,IT,Manager,1500000,2,No,,2023-07-09,,,25–34,0–2,10L+
+EMP0341,Male,43,Operations,Senior,970000,15,Yes,Salary,2009-05-26,2025-01-09,Voluntary,35–44,11+,6–10L
+EMP0342,Male,27,Finance,Mid-level,820000,2,No,,2023-08-29,,,25–34,0–2,6–10L
+EMP0343,Female,48,HR,Mid-level,700000,14,No,,2011-06-10,,,45–54,11+,6–10L
+EMP0344,Male,46,Operations,Manager,1430000,0,No,,2025-09-20,,,45–54,0–2,10L+
+EMP0345,Male,34,IT,Junior,530000,3,No,,2022-01-05,,,25–34,3–5,<6L
+EMP0346,Female,32,HR,Junior,430000,5,No,,2020-05-11,,,25–34,3–5,<6L
+EMP0347,Male,54,Operations,Manager,1430000,20,No,,2005-06-20,,,45–54,11+,10L+
+EMP0348,Female,50,Finance,Senior,1240000,19,No,,2006-01-25,,,45–54,11+,10L+
+EMP0349,Male,29,IT,Mid-level,760000,5,Yes,Personal Reasons,2020-05-30,2025-07-28,Voluntary,25–34,3–5,6–10L
+EMP0350,Female,29,HR,Manager,1450000,9,No,,2016-09-28,,,25–34,6–10,10L+
+EMP0351,Male,32,Marketing,Mid-level,700000,8,No,,2017-08-07,,,25–34,6–10,6–10L
+EMP0352,Male,60,Operations,Manager,1290000,1,No,,2024-12-26,,,55+,0–2,10L+
+EMP0353,Female,56,Operations,Manager,1380000,16,No,,2009-06-08,,,55+,11+,10L+
+EMP0354,Male,52,Operations,Senior,960000,5,Yes,Personal Reasons,2020-08-26,2025-12-16,Voluntary,45–54,3–5,6–10L
+EMP0355,Female,57,Operations,Junior,430000,15,No,,2010-11-07,,,55+,11+,<6L
+EMP0356,Male,55,Finance,Mid-level,780000,1,No,,2024-05-19,,,55+,0–2,6–10L
+EMP0357,Male,36,Marketing,Manager,1330000,9,No,,2016-12-16,,,35–44,6–10,10L+
+EMP0358,Female,49,IT,Mid-level,900000,3,No,,2022-09-01,,,45–54,3–5,6–10L
+EMP0359,Male,43,Marketing,Mid-level,900000,19,No,,2006-10-12,,,35–44,11+,6–10L
+EMP0360,Female,24,Sales,Mid-level,750000,4,No,,2021-08-10,,,<25,3–5,6–10L
+EMP0361,Female,39,Finance,Junior,390000,18,No,,2007-04-16,,,35–44,11+,<6L
+EMP0362,Male,24,Operations,Mid-level,720000,2,No,,2023-10-28,,,<25,0–2,6–10L
+EMP0363,Male,36,Finance,Senior,1150000,12,No,,2013-03-13,,,35–44,11+,10L+
+EMP0364,Female,25,Operations,Manager,1410000,5,No,,2020-11-14,,,25–34,3–5,10L+
+EMP0365,Female,44,Marketing,Junior,620000,14,No,,2011-07-20,,,35–44,11+,6–10L
+EMP0366,Male,26,Marketing,Senior,1220000,5,No,,2020-02-10,,,25–34,3–5,10L+
+EMP0367,Male,46,HR,Manager,1330000,6,No,,2019-09-15,,,45–54,6–10,10L+
+EMP0368,Male,42,Finance,Manager,1500000,17,No,,2008-03-20,,,35–44,11+,10L+
+EMP0369,Male,24,Marketing,Junior,640000,0,Yes,Organizational Decision,2025-05-01,2025-05-10,Involuntary,<25,0–2,6–10L
+EMP0370,Female,48,IT,Senior,1000000,6,No,,2019-10-26,,,45–54,6–10,10L+
+EMP0371,Female,26,Finance,Senior,1160000,5,No,,2020-11-19,,,25–34,3–5,10L+
+EMP0372,Female,24,Sales,Mid-level,780000,3,No,,2022-01-07,,,<25,3–5,6–10L
+EMP0373,Male,27,Marketing,Mid-level,830000,0,No,,2025-11-21,,,25–34,0–2,6–10L
+EMP0374,Male,49,Marketing,Manager,1470000,0,Yes,Salary,2025-05-08,2025-07-09,Voluntary,45–54,0–2,10L+
+EMP0375,Female,27,IT,Mid-level,770000,1,No,,2024-07-30,,,25–34,0–2,6–10L
+EMP0376,Male,30,Sales,Mid-level,790000,1,No,,2024-12-26,,,25–34,0–2,6–10L
+EMP0377,Female,30,Sales,Mid-level,670000,6,No,,2019-05-20,,,25–34,6–10,6–10L
+EMP0378,Male,28,Sales,Senior,1200000,6,No,,2019-05-27,,,25–34,6–10,10L+
+EMP0379,Female,26,Finance,Senior,1190000,1,No,,2024-02-27,,,25–34,0–2,10L+
+EMP0380,Male,40,IT,Mid-level,880000,6,No,,2019-04-16,,,35–44,6–10,6–10L
+EMP0381,Female,24,Marketing,Mid-level,800000,1,No,,2024-11-03,,,<25,0–2,6–10L
+EMP0382,Female,54,IT,Mid-level,770000,0,No,,2025-07-21,,,45–54,0–2,6–10L
+EMP0383,Non-binary,47,HR,Manager,1550000,11,No,,2014-10-06,,,45–54,11+,10L+
+EMP0384,Male,22,IT,Junior,640000,2,Yes,Management,2023-05-01,2025-08-19,Voluntary,<25,0–2,6–10L
+EMP0385,Female,53,Marketing,Junior,550000,13,No,,2012-06-11,,,45–54,11+,<6L
+EMP0386,Male,30,HR,Mid-level,900000,4,Yes,Work-Life Balance,2021-03-05,2025-11-21,Voluntary,25–34,3–5,6–10L
+EMP0387,Male,25,Marketing,Junior,420000,2,No,,2023-08-31,,,25–34,0–2,<6L
+EMP0388,Female,28,Operations,Senior,1160000,7,No,,2018-12-04,,,25–34,6–10,10L+
+EMP0389,Female,32,Marketing,Junior,400000,1,Yes,Work-Life Balance,2023-10-28,2025-10-22,Voluntary,25–34,0–2,<6L
+EMP0390,Female,37,Marketing,Junior,590000,5,No,,2020-08-16,,,35–44,3–5,<6L
+EMP0391,Male,48,Finance,Junior,500000,8,No,,2017-08-20,,,45–54,6–10,<6L
+EMP0392,Male,24,Finance,Senior,1000000,3,No,,2022-10-07,,,<25,3–5,10L+
+EMP0393,Female,57,IT,Junior,360000,3,No,,2022-04-15,,,55+,3–5,<6L
+EMP0394,Female,36,IT,Mid-level,700000,1,No,,2024-06-17,,,35–44,0–2,6–10L
+EMP0395,Female,56,IT,Mid-level,780000,20,No,,2005-07-24,,,55+,11+,6–10L
+EMP0396,Male,38,Finance,Junior,400000,2,No,,2023-10-31,,,35–44,0–2,<6L
+EMP0397,Male,23,HR,Senior,1050000,3,Yes,Management,2021-12-14,2025-05-07,Voluntary,<25,3–5,10L+
+EMP0398,Male,39,Sales,Mid-level,790000,18,No,,2007-02-20,,,35–44,11+,6–10L
+EMP0399,Female,33,Operations,Mid-level,650000,11,No,,2014-08-30,,,25–34,11+,6–10L
+EMP0400,Male,35,IT,Junior,650000,11,No,,2014-01-12,,,35–44,11+,6–10L
+EMP0401,Female,45,Marketing,Manager,1400000,9,Yes,Organizational Decision,2015-12-06,2025-04-04,Involuntary,45–54,6–10,10L+
+EMP0402,Male,38,Sales,Manager,1470000,2,Yes,Organizational Decision,2022-12-12,2025-09-04,Involuntary,35–44,0–2,10L+
+EMP0403,Male,26,Marketing,Manager,1270000,4,Yes,Salary,2020-12-02,2025-10-24,Voluntary,25–34,3–5,10L+
+EMP0404,Female,36,Sales,Manager,1470000,9,No,,2016-07-24,,,35–44,6–10,10L+
+EMP0405,Female,41,Finance,Mid-level,690000,14,No,,2011-11-26,,,35–44,11+,6–10L
+EMP0406,Female,27,HR,Senior,1080000,2,Yes,Work-Life Balance,2022-09-19,2025-05-15,Voluntary,25–34,0–2,10L+
+EMP0407,Female,49,Sales,Junior,400000,9,No,,2016-11-01,,,45–54,6–10,<6L
+EMP0408,Female,59,Finance,Mid-level,670000,1,No,,2024-07-16,,,55+,0–2,6–10L
+EMP0409,Female,46,Finance,Mid-level,650000,16,Yes,Organizational Decision,2009-03-23,2025-07-31,Involuntary,45–54,11+,6–10L
+EMP0410,Male,56,HR,Junior,350000,7,Yes,Career Growth,2018-08-31,2025-11-09,Voluntary,55+,6–10,<6L
+EMP0411,Female,44,Operations,Senior,1240000,20,No,,2005-11-22,,,35–44,11+,10L+
+EMP0412,Female,25,IT,Mid-level,670000,1,No,,2024-05-17,,,25–34,0–2,6–10L
+EMP0413,Female,28,Finance,Mid-level,940000,0,No,,2025-12-05,,,25–34,0–2,6–10L
+EMP0414,Male,46,Marketing,Mid-level,760000,15,Yes,Career Growth,2009-06-15,2025-01-16,Voluntary,45–54,11+,6–10L
+EMP0415,Male,30,Operations,Mid-level,850000,0,No,,2025-02-18,,,25–34,0–2,6–10L
+EMP0416,Male,56,Operations,Mid-level,780000,15,Yes,Personal Reasons,2010-01-29,2025-08-10,Voluntary,55+,11+,6–10L
+EMP0417,Female,22,HR,Manager,1420000,1,No,,2024-06-30,,,<25,0–2,10L+
+EMP0418,Male,57,Finance,Mid-level,650000,16,No,,2009-08-18,,,55+,11+,6–10L
+EMP0419,Female,22,Sales,Senior,1190000,1,Yes,Career Growth,2023-08-06,2025-05-04,Voluntary,<25,0–2,10L+
+EMP0420,Female,36,IT,Mid-level,830000,7,No,,2018-12-04,,,35–44,6–10,6–10L
+EMP0421,Female,43,Operations,Senior,1240000,5,Yes,Work-Life Balance,2019-09-23,2025-03-03,Voluntary,35–44,3–5,10L+
+EMP0422,Male,30,HR,Senior,1000000,9,No,,2016-04-24,,,25–34,6–10,10L+
+EMP0423,Male,24,IT,Manager,1250000,1,No,,2024-12-20,,,<25,0–2,10L+
+EMP0424,Male,33,HR,Senior,960000,12,No,,2013-10-04,,,25–34,11+,6–10L
+EMP0425,Female,30,HR,Junior,460000,1,No,,2024-06-27,,,25–34,0–2,<6L
+EMP0426,Female,46,Marketing,Mid-level,700000,18,Yes,Management,2007-02-19,2025-07-30,Voluntary,45–54,11+,6–10L
+EMP0427,Female,41,Operations,Senior,1020000,5,No,,2020-03-19,,,35–44,3–5,10L+
+EMP0428,Female,45,Sales,Mid-level,700000,9,No,,2016-08-04,,,45–54,6–10,6–10L
+EMP0429,Female,57,Marketing,Junior,400000,12,No,,2013-03-18,,,55+,11+,<6L
+EMP0430,Male,35,HR,Senior,1180000,3,No,,2022-10-20,,,35–44,3–5,10L+
+EMP0431,Male,41,Finance,Senior,1090000,5,No,,2020-11-16,,,35–44,3–5,10L+
+EMP0432,Male,36,Sales,Junior,360000,2,No,,2023-11-06,,,35–44,0–2,<6L
+EMP0433,Female,47,Marketing,Manager,1360000,5,No,,2020-04-23,,,45–54,3–5,10L+
+EMP0434,Male,51,IT,Mid-level,700000,18,No,,2007-01-18,,,45–54,11+,6–10L
+EMP0435,Male,39,IT,Junior,450000,0,No,,2025-11-07,,,35–44,0–2,<6L
+EMP0436,Female,31,Operations,Manager,1470000,11,Yes,Career Growth,2014-05-27,2025-11-14,Voluntary,25–34,11+,10L+
+EMP0437,Male,31,Operations,Manager,1470000,0,Yes,Personal Reasons,2025-06-11,2025-09-17,Voluntary,25–34,0–2,10L+
+EMP0438,Male,40,Finance,Manager,1290000,7,Yes,Salary,2017-08-26,2025-06-13,Voluntary,35–44,6–10,10L+
+EMP0439,Female,59,Finance,Mid-level,700000,15,No,,2010-12-21,,,55+,11+,6–10L
+EMP0440,Female,51,IT,Manager,1400000,3,No,,2022-06-11,,,45–54,3–5,10L+
+EMP0441,Male,26,Finance,Senior,1230000,5,No,,2020-09-28,,,25–34,3–5,10L+
+EMP0442,Male,49,Sales,Mid-level,910000,1,Yes,Salary,2023-12-24,2025-05-07,Voluntary,45–54,0–2,6–10L
+EMP0443,Female,27,Marketing,Manager,1490000,1,No,,2024-03-28,,,25–34,0–2,10L+
+EMP0444,Female,24,HR,Manager,1430000,3,No,,2022-05-31,,,<25,3–5,10L+
+EMP0445,Female,40,Operations,Mid-level,680000,2,No,,2023-12-14,,,35–44,0–2,6–10L
+EMP0446,Male,32,Operations,Mid-level,660000,2,No,,2023-09-24,,,25–34,0–2,6–10L
+EMP0447,Female,48,Marketing,Mid-level,910000,6,No,,2019-02-14,,,45–54,6–10,6–10L
+EMP0448,Male,25,Finance,Senior,1220000,0,No,,2025-06-10,,,25–34,0–2,10L+
+EMP0449,Female,21,Operations,Junior,640000,1,Yes,Salary,2024-08-01,2025-10-16,Voluntary,<25,0–2,6–10L
+EMP0450,Female,43,HR,Manager,1430000,13,No,,2012-02-02,,,35–44,11+,10L+
+EMP0451,Male,32,IT,Manager,1260000,4,No,,2021-02-18,,,25–34,3–5,10L+
+EMP0452,Male,36,Finance,Senior,950000,1,No,,2024-08-15,,,35–44,0–2,6–10L
+EMP0453,Male,40,Finance,Junior,620000,8,No,,2017-01-10,,,35–44,6–10,6–10L
+EMP0454,Male,49,Finance,Junior,410000,10,No,,2015-06-03,,,45–54,6–10,<6L
+EMP0455,Male,52,Operations,Mid-level,670000,16,No,,2009-12-06,,,45–54,11+,6–10L
+EMP0456,Male,46,HR,Junior,400000,4,No,,2021-04-07,,,45–54,3–5,<6L
+EMP0457,Male,24,Sales,Mid-level,730000,1,Yes,Management,2024-06-04,2025-12-06,Voluntary,<25,0–2,6–10L
+EMP0458,Female,28,Marketing,Manager,1300000,0,No,,2025-04-24,,,25–34,0–2,10L+
+EMP0459,Female,58,Operations,Senior,1180000,17,No,,2008-10-12,,,55+,11+,10L+
+EMP0460,Male,39,IT,Mid-level,920000,0,No,,2025-10-08,,,35–44,0–2,6–10L
+EMP0461,Female,34,Sales,Junior,620000,4,No,,2021-04-13,,,25–34,3–5,6–10L
+EMP0462,Female,21,Marketing,Mid-level,840000,1,No,,2024-02-03,,,<25,0–2,6–10L
+EMP0463,Female,37,Sales,Senior,1080000,9,No,,2016-01-04,,,35–44,6–10,10L+
+EMP0464,Male,50,Finance,Manager,1430000,8,No,,2017-07-31,,,45–54,6–10,10L+
+EMP0465,Female,44,HR,Senior,1040000,17,No,,2008-02-27,,,35–44,11+,10L+
+EMP0466,Male,25,Operations,Senior,1220000,2,No,,2023-02-07,,,25–34,0–2,10L+
+EMP0467,Female,40,Marketing,Junior,600000,6,No,,2019-08-31,,,35–44,6–10,6–10L
+EMP0468,Male,46,HR,Manager,1340000,10,No,,2015-12-20,,,45–54,6–10,10L+
+EMP0469,Female,46,Operations,Mid-level,750000,12,No,,2013-03-10,,,45–54,11+,6–10L
+EMP0470,Male,55,Sales,Senior,1110000,20,No,,2005-01-26,,,55+,11+,10L+
+EMP0471,Male,56,Sales,Mid-level,880000,5,No,,2020-05-04,,,55+,3–5,6–10L
+EMP0472,Male,32,HR,Junior,420000,10,No,,2015-02-01,,,25–34,6–10,<6L
+EMP0473,Female,40,Marketing,Senior,1030000,13,No,,2012-07-17,,,35–44,11+,10L+
+EMP0474,Male,28,Operations,Junior,500000,7,Yes,Organizational Decision,2017-04-19,2025-02-10,Involuntary,25–34,6–10,<6L
+EMP0475,Non-binary,45,Marketing,Mid-level,690000,16,No,,2009-12-07,,,45–54,11+,6–10L
+EMP0476,Female,47,Finance,Mid-level,750000,18,No,,2007-05-15,,,45–54,11+,6–10L
+EMP0477,Male,26,Sales,Senior,1150000,3,No,,2022-10-02,,,25–34,3–5,10L+
+EMP0478,Female,38,Operations,Mid-level,800000,6,No,,2019-10-07,,,35–44,6–10,6–10L
+EMP0479,Female,29,IT,Manager,1380000,9,No,,2016-05-27,,,25–34,6–10,10L+
+EMP0480,Male,21,Operations,Junior,630000,0,No,,2025-06-22,,,<25,0–2,6–10L
+EMP0481,Female,33,HR,Mid-level,720000,0,No,,2025-02-13,,,25–34,0–2,6–10L
+EMP0482,Male,40,Finance,Senior,1000000,4,Yes,Salary,2020-06-21,2025-04-18,Voluntary,35–44,3–5,10L+
+EMP0483,Female,50,Finance,Manager,1530000,16,No,,2009-07-15,,,45–54,11+,10L+
+EMP0484,Female,42,Sales,Mid-level,950000,15,No,,2010-09-29,,,35–44,11+,6–10L
+EMP0485,Male,22,Operations,Junior,530000,0,Yes,Salary,2025-07-08,2025-10-25,Voluntary,<25,0–2,<6L
+EMP0486,Non-binary,23,Marketing,Junior,540000,3,No,,2022-08-23,,,<25,3–5,<6L
+EMP0487,Male,27,Marketing,Manager,1370000,0,Yes,Work-Life Balance,2025-04-02,2025-11-02,Voluntary,25–34,0–2,10L+
+EMP0488,Female,34,Sales,Senior,1080000,11,No,,2014-12-29,,,25–34,11+,10L+
+EMP0489,Female,54,Marketing,Mid-level,780000,8,No,,2017-01-08,,,45–54,6–10,6–10L
+EMP0490,Female,53,IT,Manager,1310000,19,Yes,Work-Life Balance,2006-09-14,2025-11-03,Voluntary,45–54,11+,10L+
+EMP0491,Male,43,Sales,Manager,1540000,13,No,,2012-12-13,,,35–44,11+,10L+
+EMP0492,Male,42,Operations,Junior,610000,7,Yes,Management,2017-12-09,2025-01-22,Voluntary,35–44,6–10,6–10L
+EMP0493,Male,53,IT,Senior,1150000,2,No,,2023-11-10,,,45–54,0–2,10L+
+EMP0494,Male,37,Finance,Senior,1060000,14,Yes,Work-Life Balance,2011-09-16,2025-10-03,Voluntary,35–44,11+,10L+
+EMP0495,Female,27,IT,Mid-level,750000,0,Yes,Management,2024-11-16,2025-10-22,Voluntary,25–34,0–2,6–10L
+EMP0496,Male,26,Finance,Junior,470000,2,No,,2023-09-29,,,25–34,0–2,<6L
+EMP0497,Female,38,Operations,Manager,1450000,12,No,,2013-05-03,,,35–44,11+,10L+
+EMP0498,Male,28,Sales,Mid-level,680000,2,No,,2023-12-01,,,25–34,0–2,6–10L
+EMP0499,Male,51,HR,Manager,1490000,18,No,,2007-10-04,,,45–54,11+,10L+
+EMP0500,Male,29,IT,Manager,1390000,7,No,,2018-11-05,,,25–34,6–10,10L+
